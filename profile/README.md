@@ -45,8 +45,9 @@ Tiledesk helps you:
 ### Agent Studio
 
 Our Agent Studio allows you to design your ideal agentic flow in natural language. With a zero-learning curve.
-
-<img width="1588" height="828" alt="image" src="https://github.com/user-attachments/assets/111529cd-e4d4-4cf3-b532-2d6f024db968" />
+<p align="center">
+<img width="1588" alt="Agent Studio" src="https://github.com/user-attachments/assets/f5c62f68-83e1-4a3a-9847-9168ed148700" />
+</p>
 
 ### OpenAI, Anthropic, and open-source LLMs Integration
 
